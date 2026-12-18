@@ -24,9 +24,9 @@ async function clearDatabase() {
   await database.query("drop schema public cascade; create schema public;");
 }
 
-const orchertrator = {
+const orchestrator = {
   waitForAllServices,
   clearDatabase,
 };
 
-export default orchertrator;
+export default orchestrator;
